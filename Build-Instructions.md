@@ -1,4 +1,4 @@
-To build these examples, use the **QtCreator **IDE.
+To build these examples, use the **QtCreator** IDE.
 
-Open the _coin3d-examples.pro_ QtCreator project. Select "Build Project coin3d-examples" from the "Build" menu.
-An executable, coin3d-examples, will be created in xxx
+Open the _coin3d-examples.pro_ QtCreator project. Select "**Build Project coin3d-examples**" from the "**Build**" menu.
+An executable, **coin3d-examples**, will be created in xxx
